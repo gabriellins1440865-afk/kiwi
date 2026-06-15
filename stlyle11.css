@@ -1,0 +1,58 @@
+@import url('');
+
+.cabecalho{
+
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 1px solid rgb(255, 255, 255);
+
+}
+.img-perfil{
+
+    width: 200px;
+    height: 200px;
+    border-radius: 100px;
+    margin-left: 1% 2%;
+
+}
+.menu{
+
+    width: 75%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+body{
+background: #ffffff;
+background: linear-gradient(#010218 100%);
+}
+.abc{
+
+    color: #ffffff;
+
+}
+.mm{
+
+    color: #ffffff;
+
+}
+.nn{
+
+    color: #ffffff;
+
+}
+.bb{
+
+    color: #ffffff;
+
+}
+.vv{
+
+    color: #ffffff;
+}
+.principal-superior-esquerdo{
+
+    height: 50vh;
+
+}
